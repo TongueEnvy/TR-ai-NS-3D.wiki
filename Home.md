@@ -6,3 +6,4 @@ Rules for level design:
 
 1. The bottom two rows may not contain platforms
 2. The top row must contain platforms
+3. Starting rooms are exempt from rule 1.
